@@ -2,7 +2,7 @@
 title: 'Work in Progress'
 widget: blank
 headless: true
-active: true
+active: false
 weight: 85
 
 design:
