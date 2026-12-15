@@ -35,12 +35,12 @@
 
 [[redirects]]
   from = "/authors/harjoat-bhamra/*"
-  to = "https://www.imperial.ac.uk/business-school/authors/hbhamra"
+  to = "https://harjoatbhamra.com"
   status = 302
   force = true
 
 [[redirects]]
   from = "/authors/christian-dorion/*"
-  to = "https://www.hec.ca/en/profs/christian.dorion.html"
+  to = "https://christiandorion.net"
   status = 302
   force = true
