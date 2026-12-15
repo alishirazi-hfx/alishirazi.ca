@@ -14,7 +14,7 @@ organizations:
   url: https://www.smu.ca
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include Asset Pricing, Granular Economies, and Corporate Bond Markets.
+bio: My research studies how market concentration and inflation shape asset prices in equity and corporate bond markets.
 
 
 # Interests to show in About widget
@@ -68,36 +68,11 @@ social:
 #   link: media/resume.pdf
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
-email: "ali.abolghasemi@hec.ca"
+email: "ali.shirazi@smu.ca"
 
 # Highlight the author in author lists? (true/false)
 highlight_name: true
 #{{< icon name="download" pack="fas" >}} Download my {{< staticref "uploads/CV.pdf" "newtab" >}}CV{{< /staticref >}}.
 ---
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
-\
-\
-\
-\
+
 I am an Assistant Professor of Finance at the Sobey School of Business, Saint Mary's University. My research examines how market concentration — the growing dominance of a small number of very large firms — shapes asset prices. In recent work, my co-authors and I show that concentration risk is priced in both U.S. equities and corporate bonds, with implications for diversification, portfolio allocation, and financial stability. You can download my CV {{< staticref "uploads/CV.pdf" "newtab" >}}here{{< /staticref >}}.
-\
-\
-&emsp;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
