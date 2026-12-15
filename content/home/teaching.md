@@ -9,11 +9,9 @@ design:
   columns: '2'
 ---
 
-Courses I teach at the Sobey School of Business, Saint Mary's University:
+Courses I teach in 2027 at the Sobey School of Business, Saint Mary's University:
 
 - **Theory of Asset Pricing** (PhD)
-- **Financial Econometrics** (PhD, directed studies)
 - **Fixed Income Securities** (Master of Finance)
-- **Business Finance** (MBA)
 - **International Financial Management** (BComm)
 - **Business Finance I** (BComm)
