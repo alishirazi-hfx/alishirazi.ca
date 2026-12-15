@@ -53,6 +53,40 @@ summary: "Market concentration is priced in the cross-section of U.S. equity ret
 
 tags: []
 
+# Venues where the paper was presented, most recent first (shown on the paper's card).
+# coauthor: true marks a talk given by a co-author; it is kept for the record and not shown.
+presentations:
+- event: SAIF Annual Research Conference
+  year: 2026
+  coauthor: true
+- event: London Quant Group Meeting
+  year: 2025
+  coauthor: true
+- event: Queen's University
+  year: 2025
+  coauthor: true
+- event: European Finance Association Annual Meeting
+  year: 2023
+- event: Financial Management Association Annual Conference
+  year: 2023
+- event: The Australian National University
+  year: 2023
+  coauthor: true
+- event: The University of Queensland
+  year: 2023
+  coauthor: true
+- event: Saint Mary's University
+  year: 2022
+- event: Northern Finance Association Annual Meeting
+  year: 2020
+  coauthor: true
+- event: Université Laval
+  year: 2020
+  coauthor: true
+- event: HEC-McGill Winter Workshop
+  year: 2020
+  coauthor: true
+
 # Display this page in the Featured widget?
 featured: true
 

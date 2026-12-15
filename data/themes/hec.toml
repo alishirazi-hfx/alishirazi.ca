@@ -4,23 +4,22 @@ name = "hec"
 # Is theme light or dark?
 light = true
 
-# Primary
-#primary = "#1565c0"
-#primary = "#003C71" # the original primary color - change to this one is things did not work well with SMU's
-primary = "#612141" #SMU's Marron color (primary color) SMU's red: ＃gD2235
+# Primary: SMU maroon (official brand colour, smu.ca/brand). Used for links, buttons and accents only.
+# Previous primaries: "#1565c0" (theme default), "#003C71" (HEC navy).
+primary = "#612141"
 
-
-# Menu
+# Menu: white bar, near-black text, maroon for the active section.
 menu_primary = "#fff"
-menu_text = "#34495e"
-menu_text_active = "003C71"
-#menu_text_active = "612141"
-menu_title = "#2b2b2b"
+menu_text = "#1f1f1f"
+menu_text_active = "#612141"
+menu_title = "#1f1f1f"
 
-# Home sections
-home_section_odd = "rgb(247, 247, 247)"
-home_section_even = "rgb(225, 225, 225)"
+# Home sections: white and a very light warm grey, so cards and text stay crisp.
+# Previous values: "rgb(247, 247, 247)" and "rgb(225, 225, 225)".
+home_section_odd = "#ffffff"
+home_section_even = "#f6f4f1"
 
 [dark]
-  link = "#bbdefb"
-  link_hover = "#bbdefb"
+  # A light tint of SMU maroon, readable on the dark background (was light blue "#bbdefb").
+  link = "#e6a8c4"
+  link_hover = "#f3cfe0"

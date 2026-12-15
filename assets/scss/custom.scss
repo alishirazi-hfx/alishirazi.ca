@@ -1,0 +1,67 @@
+// Paper cards: "Presented at" line and the Abstract drop-down (see layouts/partials/li_card.html).
+
+.pub-presented {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: rgba(127, 127, 127, 1);
+  margin: 0.25rem 0 0.75rem;
+}
+
+.pub-presented-label {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 0.75rem;
+  margin-right: 0.35rem;
+}
+
+.pub-sep {
+  margin: 0 0.35rem;
+}
+
+.pub-venue {
+  white-space: nowrap;
+}
+
+.pub-abstract > summary {
+  list-style: none;
+  cursor: default;
+}
+
+// Hide the browser's own disclosure triangle.
+.pub-abstract > summary::-webkit-details-marker {
+  display: none;
+}
+
+.pub-abstract-toggle {
+  cursor: pointer;
+}
+
+.pub-abstract-toggle::after {
+  content: "\25BE"; // ▾
+  margin-left: 0.35em;
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+.pub-abstract[open] .pub-abstract-toggle {
+  color: #fff;
+  background-color: $sta-primary;
+  border-color: $sta-primary;
+}
+
+.pub-abstract[open] .pub-abstract-toggle::after {
+  transform: rotate(180deg);
+}
+
+.pub-abstract-text {
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid $sta-primary;
+  background: rgba(127, 127, 127, 0.07);
+  font-size: 0.95rem;
+}
+
+.pub-abstract-text p:last-child {
+  margin-bottom: 0;
+}

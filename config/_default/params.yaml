@@ -9,7 +9,7 @@
 
 theme: hec
 day_night: true
-font: Raleway 
+font: minimal  # Montserrat headings, Roboto text. "Raleway" is not a font pack in this theme version, so it was falling back to this anyway.
 font_size: L
 
 # SEO
