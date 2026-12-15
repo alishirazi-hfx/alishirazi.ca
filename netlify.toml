@@ -19,3 +19,9 @@
   package = "netlify-plugin-hugo-cache-resources"
   [plugins.inputs]
     debug = true
+
+# Old placeholder address of "Too Big to Diversify"
+[[redirects]]
+  from = "/publication/example/*"
+  to = "/publication/too-big-to-diversify/"
+  status = 301
