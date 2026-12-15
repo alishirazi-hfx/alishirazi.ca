@@ -178,6 +178,65 @@ ul.ul-edu li .description p.institution {
   background: $sta-dark-link;
 }
 
+// The badge links to the award announcement.
+.pub-award a,
+.pub-award a:hover,
+.pub-award a:focus {
+  color: inherit;
+}
+
+.pub-award a:hover {
+  text-decoration: underline;
+}
+
+.pub-award-ext {
+  margin-left: 0.3em;
+  font-size: 0.9em;
+}
+
+.pub-award a:focus-visible {
+  outline-color: #fff;
+}
+
+.dark .pub-award a:focus-visible {
+  outline-color: #1f1f1f;
+}
+
+// Menu: larger items, in full colour. The current section stays bold and maroon (theme default).
+.navbar .navbar-nav .nav-link {
+  font-size: 1.1rem;
+  color: $sta-menu-text;
+}
+
+// Paper cards: highlighted when the cursor is over them, or a link inside has keyboard focus.
+#featured .card-simple {
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+#featured .card-simple:hover,
+#featured .card-simple:focus-within {
+  border-color: $sta-primary;
+  box-shadow: 0 6px 18px rgba(97, 33, 65, 0.14);
+  transform: translateY(-2px);
+}
+
+.dark #featured .card-simple:hover,
+.dark #featured .card-simple:focus-within {
+  border-color: $sta-dark-link;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #featured .card-simple {
+    transition: none;
+  }
+
+  #featured .card-simple:hover,
+  #featured .card-simple:focus-within {
+    transform: none;
+  }
+}
+
 // Contact links: icon with a short label underneath.
 .network-labelled li {
   margin-right: 18px;

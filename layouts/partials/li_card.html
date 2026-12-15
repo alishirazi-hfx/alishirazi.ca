@@ -30,8 +30,17 @@
     <a href="{{ $item.RelPermalink }}">{{ $item.Title }}</a>
   </h3>
 
+  {{/* `award_url` in the front matter turns the badge into a link to the announcement. */}}
   {{ with $item.Params.award }}
-  <p class="pub-award"><span class="pub-award-icon" aria-hidden="true">★</span> {{ . | markdownify }}</p>
+  <p class="pub-award">
+    {{- with $item.Params.award_url -}}
+    <a href="{{ . }}" target="_blank" rel="noopener">
+    {{- end -}}
+    <span class="pub-award-icon" aria-hidden="true">★</span> {{ . | markdownify }}
+    {{- with $item.Params.award_url -}}
+    <span class="pub-award-ext" aria-hidden="true">↗</span><span class="sr-only"> (announcement, opens in a new tab)</span></a>
+    {{- end -}}
+  </p>
   {{ end }}
 
   {{ if eq $item.Type "event" }}

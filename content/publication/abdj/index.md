@@ -33,6 +33,7 @@ publication: 'Working Paper'
 
 # Award, shown as a badge under the title on the paper's card.
 award: 'Best Paper Award in Asset Pricing, 2026 SAIF Annual Research Conference'
+award_url: 'https://en.saif.sjtu.edu.cn/conference_forums/434.html'
 #publication_short: WP
 
 abstract: "Market concentration drives the cross-sectional price of systematic risk. We develop
