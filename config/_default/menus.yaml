@@ -26,6 +26,9 @@ main:
 
 # Link to a PDF of your resume/CV from the menu.
 # To enable, copy your resume/CV to `static/uploads/resume.pdf` and uncomment the lines below.
+  - name: 'Teaching'
+    url: '#teaching'
+    weight: 25
   - name: CV
     url: uploads/CV.pdf
     weight: 30

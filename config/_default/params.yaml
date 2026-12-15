@@ -18,7 +18,7 @@ site_type: Person
 local_business_type: ''
 org_name: 'Saint Marys University, Sobey School of Business'
 description: 'Assistant Professor of Finance at Saint Marys University'
-twitter: '@Ali_Shirazi_SSB'
+twitter: 'Ali_Shirazi_SSB'
 
 #google_analytics: 'UA-190995411-1'
 
@@ -26,9 +26,9 @@ google_analytics: 'G-Q9ZJH34NM4'
 # Contact (edit or remove options as required)
 
 email: ali.shirazi@smu.ca
-phone: 514-293-2955
+phone: '+1 902-420-5067'
 address:
-  street: 903 Robie St, Halifax, NS B3H 3C2
+  street: 923 Robie St, Halifax, NS B3H 3C3
   city: Halifax
   region: NS
 #  postcode: '94305'
