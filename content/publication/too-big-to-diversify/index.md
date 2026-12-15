@@ -18,7 +18,6 @@ abstract: "We show that concentration risk is priced in corporate bonds. When a 
 summary: "Concentration risk, the dominance of a few large firms, is priced in corporate bonds: bonds that do poorly when concentration rises earn higher returns."
 
 featured: true
-accomplishments: true
 
 url_pdf: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5545038"
 url_code: ""

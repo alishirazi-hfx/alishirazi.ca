@@ -9,7 +9,7 @@
 
 theme: hec
 day_night: true
-font: times  # data/fonts/times.toml: Tinos, the web version of Times New Roman
+font: source-serif  # data/fonts/source-serif.toml: Source Serif 4
 font_size: M  # XS 14px · S 16px · M 18px · L 21px · XL 23px
 
 # SEO
