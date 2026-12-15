@@ -39,8 +39,8 @@ raises aggregate profits today; creative destruction then weakens as incumbents 
 slowing productivity growth tomorrow. Higher concentration is therefore associated with
 lower expected dividend growth in the model, qualifying it as an observable long-run-risk
 state variable under recursive preferences. We take this mechanism to U.S. equity data
-from 1973 to 2024. Rising concentration coincides with macroeconomic and financial bad-
-state variables. Exposure to concentration risk is priced negatively in the cross-section, and
+from 1973 to 2024. Rising concentration coincides with macroeconomic and financial bad-state
+variables. Exposure to concentration risk is priced negatively in the cross-section, and
 the pricing is orthogonal to the Fama–French factors. The slope of the Security Market
 Line flips from positive in falling-concentration months to negative in rising-concentration
 months. The concentration premium is most visible in the Betting-Against-Beta strategy,

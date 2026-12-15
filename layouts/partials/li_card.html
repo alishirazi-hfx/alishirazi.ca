@@ -59,7 +59,7 @@
   {{ with $item.Params.presentations }}
   <p class="pub-presented">
     <span class="pub-presented-label">Presented at</span>
-    {{ range $i, $p := . }}{{ if $i }}<span class="pub-sep" aria-hidden="true">·</span>{{ end }}<span class="pub-venue">{{ $p.event | markdownify }}{{ with $p.year }} ({{ . }}){{ end }}</span>{{ end }}
+    {{ range $i, $p := . }}{{ if $i }} <span class="pub-sep" aria-hidden="true">·</span> {{ end }}<span class="pub-venue">{{ $p.event | markdownify }}{{ with $p.year }} ({{ . }}){{ end }}</span>{{ end }}
   </p>
   {{ end }}
 
