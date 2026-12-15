@@ -25,3 +25,22 @@
   from = "/publication/example/*"
   to = "/publication/too-big-to-diversify/"
   status = 301
+
+# Co-author names link to their own websites
+[[redirects]]
+  from = "/authors/alexandre-jeanneret/*"
+  to = "https://www.alexandrejeanneret.net/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/authors/harjoat-bhamra/*"
+  to = "https://www.imperial.ac.uk/business-school/authors/hbhamra"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/authors/christian-dorion/*"
+  to = "https://www.hec.ca/en/profs/christian.dorion.html"
+  status = 302
+  force = true
