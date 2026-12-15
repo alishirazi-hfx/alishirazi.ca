@@ -19,10 +19,6 @@
   margin: 0 0.35rem;
 }
 
-.pub-venue {
-  white-space: nowrap;
-}
-
 .pub-abstract > summary {
   list-style: none;
   cursor: default;
@@ -64,4 +60,29 @@
 
 .pub-abstract-text p:last-child {
   margin-bottom: 0;
+}
+
+// Night mode: maroon is too dark on the dark background, so buttons and accents use the light
+// maroon tint set as the dark link colour in data/themes/hec.toml.
+.dark .pub-presented {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.dark .btn-outline-primary,
+.dark .pub-abstract-toggle {
+  color: $sta-dark-link;
+  border-color: $sta-dark-link;
+}
+
+.dark .btn-outline-primary:hover,
+.dark .btn-outline-primary:focus,
+.dark .pub-abstract[open] .pub-abstract-toggle {
+  color: #1f1f1f;
+  background-color: $sta-dark-link;
+  border-color: $sta-dark-link;
+}
+
+.dark .pub-abstract-text {
+  border-left-color: $sta-dark-link;
+  background: rgba(255, 255, 255, 0.05);
 }

@@ -55,8 +55,13 @@
   </a>
   {{ end }}
 
-  {{/* Site override: venues where the paper was presented, from `presentations` in the front matter. */}}
-  {{ with $item.Params.presentations }}
+  {{/* Site override: venues where the paper was presented, from `presentations` in the front matter.
+       Only venues from the year of the paper's `date` onward are shown; earlier ones stay in the file. */}}
+  {{ $venues := slice }}
+  {{ range $item.Params.presentations }}
+    {{ if ge (int .year) $item.Date.Year }}{{ $venues = $venues | append . }}{{ end }}
+  {{ end }}
+  {{ with $venues }}
   <p class="pub-presented">
     <span class="pub-presented-label">Presented at</span>
     {{ range $i, $p := . }}{{ if $i }} <span class="pub-sep" aria-hidden="true">·</span> {{ end }}<span class="pub-venue">{{ $p.event | markdownify }}{{ with $p.year }} ({{ . }}){{ end }}</span>{{ end }}
