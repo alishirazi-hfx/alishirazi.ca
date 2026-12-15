@@ -14,6 +14,3 @@ header:
   caption: ""
   image: ""
 ---
-## Work in Progress
-
-{{< icon name="file-alt" pack="far" >}} *Concentration Risk and Equity-Bond Correlation* (2026)
