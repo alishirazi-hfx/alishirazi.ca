@@ -1,0 +1,12 @@
+# Font style metadata
+name = "Times"
+
+# Tinos is the web version of Times New Roman (same letter shapes and spacing), so the site looks
+# the same on every device, including phones that do not have Times installed.
+google_fonts = "family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Mono"
+
+# Font families
+heading_font = "Tinos"
+body_font = "Tinos"
+nav_font = "Tinos"
+mono_font = "Roboto Mono"

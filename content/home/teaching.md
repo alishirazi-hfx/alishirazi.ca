@@ -6,7 +6,7 @@ active: true
 weight: 85
 
 design:
-  columns: '2'
+  columns: '1'
 ---
 
 Courses I teach in 2027 at the Sobey School of Business, Saint Mary's University:

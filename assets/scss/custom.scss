@@ -86,3 +86,28 @@
   border-left-color: $sta-dark-link;
   background: rgba(255, 255, 255, 0.05);
 }
+
+// Home sections: the title sits right above its content, at a modest size.
+.home-section .section-heading h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+// Keep single-column sections at a comfortable reading width.
+#news .container,
+#featured .container,
+#teaching .container {
+  max-width: 900px;
+}
+
+.home-section .section-heading,
+.home-section .section-heading h1 {
+  text-align: left !important;
+}
+
+// Less empty space between sections (the theme default is 110px above and below).
+.home-section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}

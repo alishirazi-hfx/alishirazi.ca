@@ -6,7 +6,7 @@ active: true
 weight: 25
 
 design:
-  columns: '2'
+  columns: '1'
   spacing:
     padding: ['40px', '0', '40px', '0']
 ---
