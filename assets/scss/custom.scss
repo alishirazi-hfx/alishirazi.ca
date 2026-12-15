@@ -3,7 +3,7 @@
 .pub-presented {
   font-size: 0.85rem;
   line-height: 1.6;
-  color: rgba(127, 127, 127, 1);
+  color: #555;
   margin: 0.25rem 0 0.75rem;
 }
 
@@ -88,7 +88,8 @@
 }
 
 // Home sections: the title sits right above its content, at a modest size.
-.home-section .section-heading h1 {
+.home-section .section-heading h1,
+.home-section .section-heading h2 {
   font-size: 1.6rem;
   font-weight: 700;
   margin-bottom: 0.25rem;
@@ -103,7 +104,8 @@
 }
 
 .home-section .section-heading,
-.home-section .section-heading h1 {
+.home-section .section-heading h1,
+.home-section .section-heading h2 {
   text-align: left !important;
 }
 
@@ -111,4 +113,101 @@
 .home-section {
   padding-top: 60px;
   padding-bottom: 60px;
+}
+
+// ---------------------------------------------------------------------------------------------
+// Readability and accessibility
+
+// Times look everywhere, with a serif fallback if Google Fonts does not load (the theme's own
+// fallback is sans-serif).
+html,
+body,
+h1, h2, h3, h4, h5, h6,
+.navbar-light,
+.section-subheading,
+.btn {
+  font-family: Tinos, "Times New Roman", Times, Georgia, serif;
+}
+
+// Paper summaries at near body size (the theme sets 0.8rem).
+.card-simple .article-style {
+  font-size: 0.95rem;
+}
+
+// Darker greys: about 7:1 contrast on white, above the 4.5:1 minimum for small text.
+.article-metadata,
+.article-metadata a,
+.portrait-title h3,
+ul.ul-edu li .description p.institution {
+  color: #555;
+}
+
+.dark .article-metadata,
+.dark .article-metadata a,
+.dark .portrait-title h3,
+.dark ul.ul-edu li .description p.institution {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+// The name is now the page's main heading (h1); keep the theme's look for it.
+.portrait-title h1 {
+  font-size: 1.75em;
+  font-weight: 400;
+  color: #000;
+  margin: 20px 0 10px;
+}
+
+.dark .portrait-title h1 {
+  color: #fff;
+}
+
+// Award badge under a paper's title.
+.pub-award {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #fff;
+  background: $sta-primary;
+  border-radius: 3px;
+  padding: 0.15rem 0.6rem;
+  margin: 0 0 0.6rem;
+}
+
+.dark .pub-award {
+  color: #1f1f1f;
+  background: $sta-dark-link;
+}
+
+// Contact links: icon with a short label underneath.
+.network-labelled li {
+  margin-right: 18px;
+}
+
+.network-labelled a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.network-labelled .network-svg {
+  width: 2rem;
+  height: 2rem;
+}
+
+.network-label {
+  font-size: 0.8rem;
+  margin-top: 0.2rem;
+}
+
+// Visible focus ring for keyboard users.
+a:focus-visible,
+summary:focus-visible,
+.btn:focus-visible {
+  outline: 2px solid $sta-primary;
+  outline-offset: 2px;
+}
+
+.dark a:focus-visible,
+.dark summary:focus-visible {
+  outline-color: $sta-dark-link;
 }

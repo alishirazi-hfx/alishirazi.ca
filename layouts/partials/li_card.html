@@ -15,6 +15,25 @@
 
 <div class="card-simple">
 
+  {{ $resource := ($item.Resources.ByType "image").GetMatch "*featured*" }}
+  {{ $anchor := $item.Params.image.focal_point | default "Smart" }}
+  {{ with $resource }}
+  {{ $image := .Fill (printf "808x455 %s" $anchor) }}
+  <a href="{{ $item.RelPermalink }}">
+    <div class="img-hover-zoom"><img src="{{ $image.RelPermalink }}" class="article-banner" alt="{{ $item.Title }}" loading="lazy"></div>
+  </a>
+  {{end}}
+
+  {{/* Site override: the title comes first (as a heading under the section title), then any award,
+       then authors and date. */}}
+  <h3 class="section-subheading article-title mb-2 mt-0">
+    <a href="{{ $item.RelPermalink }}">{{ $item.Title }}</a>
+  </h3>
+
+  {{ with $item.Params.award }}
+  <p class="pub-award"><span class="pub-award-icon" aria-hidden="true">★</span> {{ . | markdownify }}</p>
+  {{ end }}
+
   {{ if eq $item.Type "event" }}
   <div class="article-metadata">
     {{ if $item.Params.authors }}
@@ -33,19 +52,6 @@
   {{ else }}
     {{ partial "page_metadata" (dict "page" $item "is_list" 1) }}
   {{ end }}
-
-  {{ $resource := ($item.Resources.ByType "image").GetMatch "*featured*" }}
-  {{ $anchor := $item.Params.image.focal_point | default "Smart" }}
-  {{ with $resource }}
-  {{ $image := .Fill (printf "808x455 %s" $anchor) }}
-  <a href="{{ $item.RelPermalink }}">
-    <div class="img-hover-zoom"><img src="{{ $image.RelPermalink }}" class="article-banner" alt="{{ $item.Title }}" loading="lazy"></div>
-  </a>
-  {{end}}
-
-  <div class="section-subheading article-title mb-1 mt-3">
-    <a href="{{ $item.RelPermalink }}">{{ $item.Title }}</a>
-  </div>
 
   {{ with $summary }}
   <a href="{{ $item.RelPermalink }}" class="summary-link">
