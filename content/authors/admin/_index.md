@@ -10,8 +10,8 @@ role: Assistant Professor of Finance
 
 # Organizations/Affiliations to show in About widget
 organizations:
-- name: Saint Mary's University
-  url: https://www.smu.ca
+- name: Sobey School of Business
+  url: https://www.smu.ca/sobey/
 
 # Short bio (displayed in user profile at end of posts)
 bio: My research studies how market concentration and inflation shape asset prices in equity and corporate bond markets.
