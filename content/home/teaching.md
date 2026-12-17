@@ -9,7 +9,7 @@ design:
   columns: '1'
 ---
 
-Courses I teach in 2027 at the Sobey School of Business, Saint Mary's University:
+Courses for 2027:
 
 - **Theory of Asset Pricing** (PhD)
 - **Fixed Income Securities** (Master of Finance)
